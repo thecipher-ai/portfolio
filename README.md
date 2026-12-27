@@ -2,13 +2,7 @@
 
 Personal site of Mohtashim Shahid, AI Engineer. Plain HTML, CSS and JavaScript, with no build step.
 
-## Run it
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open http://localhost:8000.
+**Live site:** https://portfolio-indol-ten-xvq68ib6ke.vercel.app
 
 ## Edit it
 
@@ -24,4 +18,4 @@ Then open http://localhost:8000.
 
 ## Deploy
 
-Import the repository on Vercel with the framework preset "Other". It needs no build command.
+Hosted on Vercel with the framework preset "Other" and no build command.
