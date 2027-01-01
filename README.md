@@ -2,7 +2,7 @@
 
 Personal site of Mohtashim Shahid, AI Engineer. Plain HTML, CSS and JavaScript, with no build step.
 
-**Live site:** https://portfolio-indol-ten-xvq68ib6ke.vercel.app
+**Live site:** https://mohtashim-shahid.vercel.app
 
 ## Edit it
 
